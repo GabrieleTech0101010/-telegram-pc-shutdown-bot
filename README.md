@@ -78,6 +78,10 @@ python telegram_shutdown_bot.py
 
 You will see `Bot avviato. In ascolto dei messaggi...` (bot started, listening for messages). Now open the chat with your bot on Telegram and send **`spegni`**: the PC will shut down after 5 seconds.
 
+> **Recommended:** once everything is set up and working, configure the bot to **start automatically when Windows starts** (see [Start automatically with Windows](#start-automatically-with-windows-optional)), so it is always ready.
+>
+> **Do not close the terminal window** (or the background startup window) while the bot is running: closing it stops the bot, and you will no longer be able to shut down your PC remotely. If it gets in the way, just minimize it.
+
 ## Commands
 
 | Message | Action |
@@ -103,6 +107,9 @@ To keep the bot always running:
 cd /d C:\path\to\the\project
 pythonw telegram_shutdown_bot.py
 ```
+
+<img width="762" height="298" alt="schema" src="https://github.com/user-attachments/assets/cd71d368-90e7-4d7a-bfb6-3e438edd6112" />
+
 
 ## Security
 
