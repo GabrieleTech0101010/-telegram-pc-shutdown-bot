@@ -21,6 +21,9 @@ The program runs in the background on your PC and listens for messages sent to y
 
 **Security:** the bot only responds to your own chat ID. Messages from anyone else are ignored, so nobody can shut down your PC even if they find your bot.
 
+<img width="829" height="254" alt="pcbot" src="https://github.com/user-attachments/assets/0fe8e906-4799-43af-a6ac-f2ba6fc672da" />
+
+
 ## Requirements
 
 - Windows 10/11
